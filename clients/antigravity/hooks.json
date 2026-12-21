@@ -1,0 +1,11 @@
+{
+  "mymemory": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./hooks/antigravity.mjs",
+        "timeout": 8
+      }
+    ]
+  }
+}

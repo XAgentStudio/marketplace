@@ -1,0 +1,12 @@
+{
+  "name": "xagentstudio",
+  "owner": {
+    "name": "XAgentStudio"
+  },
+  "plugins": [
+    {
+      "name": "mymemory",
+      "source": "./plugins/mymemory-claude"
+    }
+  ]
+}

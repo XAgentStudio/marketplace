@@ -1,0 +1,13 @@
+{
+  "name": "mymemory",
+  "version": "0.40.0",
+  "description": "回顾项目进度，记下重要决定和待办",
+  "displayName": "MyMemory 记忆助手",
+  "author": "MyMemory",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "回顾这个项目最近的决定和下一步。",
+    "整理我的待办。",
+    "记录当前进展和下一步，方便换助手后继续。"
+  ]
+}

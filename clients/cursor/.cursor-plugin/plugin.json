@@ -1,0 +1,9 @@
+{
+  "name": "mymemory",
+  "version": "0.40.0",
+  "description": "回顾项目进度，记下重要决定和待办",
+  "displayName": "MyMemory 记忆助手",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "hooks": "./hooks/hooks.json"
+}

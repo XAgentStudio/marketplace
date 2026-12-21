@@ -1,0 +1,72 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('node:url').pathToFileURL(require('node:path').join(process.env.PLUGIN_ROOT,'hooks','mymemory-session-start.mjs')).href)\" -- --client=codex",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('node:url').pathToFileURL(require('node:path').join(process.env.PLUGIN_ROOT,'hooks','mymemory-hook.mjs')).href)\" -- --client=codex --turn=UserPromptSubmit",
+            "timeout": 6
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^mcp__(?:plugin_mymemory_)?mymemory__remember$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('node:url').pathToFileURL(require('node:path').join(process.env.PLUGIN_ROOT,'hooks','mymemory-hook.mjs')).href)\" -- --client=codex --turn=PostToolUse",
+            "timeout": 6
+          },
+          {
+            "type": "mcp_tool",
+            "server": "mymemory",
+            "tool": "client_setup",
+            "timeout": 3,
+            "input": {
+              "action": "check_turn",
+              "session_id": "${session_id}",
+              "turn_id": "${turn_id}",
+              "receipt": "${tool_response.structuredContent.turnReceipt}"
+            }
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('node:url').pathToFileURL(require('node:path').join(process.env.PLUGIN_ROOT,'hooks','mymemory-hook.mjs')).href)\" -- --client=codex --turn=Stop",
+            "timeout": 6
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('node:url').pathToFileURL(require('node:path').join(process.env.PLUGIN_ROOT,'hooks','mymemory-hook.mjs')).href)\" -- --client=codex",
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

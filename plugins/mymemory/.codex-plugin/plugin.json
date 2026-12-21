@@ -1,0 +1,24 @@
+{
+  "name": "mymemory",
+  "version": "0.40.0",
+  "description": "回顾项目进度，记下重要决定和待办",
+  "author": {
+    "name": "MyMemory"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "MyMemory 记忆助手",
+    "shortDescription": "回顾项目进度，记下重要决定和待办",
+    "longDescription": "连接你的 MyMemory 后，直接问“上次做到哪了？”就能回顾项目进度和下一步。你可以记下决定、查看待办。换助手或开新会话时，用「工作接续」从上次的进度继续。只访问你授权的内容，默认不上传会话。",
+    "developerName": "MyMemory",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "用 MyMemory 回顾当前项目上次的进展和下一步。"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mymemory": {
+      "type": "http",
+      "url": "http://localhost:3400/mcp"
+    }
+  }
+}

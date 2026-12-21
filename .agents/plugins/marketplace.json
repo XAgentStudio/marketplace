@@ -1,0 +1,20 @@
+{
+  "name": "xagentstudio",
+  "interface": {
+    "displayName": "XAgentStudio"
+  },
+  "plugins": [
+    {
+      "name": "mymemory",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mymemory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
